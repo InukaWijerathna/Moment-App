@@ -1,6 +1,4 @@
-# Moment
-
-by [@InukaWijerathna](https://github.com/InukaWijerathna)
+# Moment -Count-down & Count-up App
 
 **An ad-free Android app for the moments ahead and the memories behind.**
 
