@@ -142,7 +142,7 @@ private fun MomentApp() {
                     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                         Label("EVERY SECOND HAS A STORY.", Modifier.padding(top = 8.dp))
                         Text("by @InukaWijerathna", fontFamily = Mono, fontSize = 12.sp,
-                            color = colors.onBackground.copy(alpha = .7f))
+                            color = colors.onBackground.copy(alpha = .5f))
                     }
                 }
             }
