@@ -1,5 +1,7 @@
 # Moment
 
+by [@InukaWijerathna](https://github.com/InukaWijerathna)
+
 **An ad-free Android app for the moments ahead and the memories behind.**
 
 Moment tracks upcoming events and time elapsed since past events, with a Nothing OS-inspired interface: monochrome cards, dot-matrix lettering, and a little red.
@@ -27,7 +29,7 @@ I wanted a countdown app for my own requirements: track events that have passed 
 ## Install
 
 1. Open [Releases](https://github.com/InukaWijerathna/moment/releases/latest).
-2. Download `Moment-v1.0.0.apk` to your Android phone.
+2. Download `Moment-v1.0.1.apk` to your Android phone.
 3. Open the APK and allow installation from that source if Android asks.
 
 Requires **Android 8.0 (API 26) or later**. This is a directly distributed APK, not a Play Store listing.
