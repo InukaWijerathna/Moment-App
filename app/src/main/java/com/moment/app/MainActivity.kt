@@ -98,7 +98,7 @@ private fun MomentApp() {
     else lightColorScheme(primary = Red, background = Color(0xFFF0EDE7), surface = Color(0xFFFAF9F6), onSurface = Color(0xFF191919), onBackground = Color(0xFF191919))
     MaterialTheme(colorScheme = colors) {
         val shown = events.filter { filter == 0 || (filter == 1 && it.at > now) || (filter == 2 && it.at <= now) }
-            .asReversed()
+            .sortedWith(compareBy<Event> { it.at > now }.thenByDescending { it.at })
         Scaffold(containerColor = colors.background, floatingActionButton = {
             ExtendedFloatingActionButton(onClick = { creating = true }, containerColor = Red, contentColor = Color.White, shape = RoundedCornerShape(28.dp)) {
                 Text("+", fontSize = 26.sp); Spacer(Modifier.width(12.dp)); Text("NEW MOMENT", fontFamily = Mono, fontSize = 12.sp)
@@ -148,7 +148,6 @@ private fun MomentApp() {
             }
         }
         if (creating || editor != null) EventEditor(editor, onDismiss = { creating = false; editor = null }, onSave = { event ->
-            // Storage order tracks creation order. Editing preserves the original position.
             save(if (creating) events + event else events.map { if (it.id == event.id) event else it })
             creating = false; editor = null
         }, onDelete = { deleting = editor; editor = null })

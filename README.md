@@ -20,7 +20,7 @@ I wanted a countdown app for my own requirements: track events that have passed 
 - Automatic emphasis: large day count at 24 hours or more; large `HH:MM:SS` timer and small day count below 24 hours.
 - Add, edit, and delete events with native date and time pickers.
 - All, Upcoming, and Past filters, plus Life, Travel, and Work categories.
-- Newest timers appear first in every filter. Editing a timer keeps its position.
+- All shows Since timers above Until timers. Each group lists later event dates first, as do the Past and Upcoming filters.
 - Light and dark themes, a timer launcher icon, and themed Android icon support.
 - Local storage that survives app restarts.
 - No ads, account signup, or internet requirement.
