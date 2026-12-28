@@ -1,18 +1,18 @@
-# Moment -Count-down & Count-up App
+# Time Until — Countdown & Count-up App
 
 **An ad-free Android app for the moments ahead and the memories behind.**
 
-Moment tracks upcoming events and time elapsed since past events, with a Nothing OS-inspired interface: monochrome cards, dot-matrix lettering, and a little red.
+Time Until (formerly Moment) tracks upcoming events and time elapsed since past events, with a Nothing OS-inspired interface: monochrome cards, dot-matrix lettering, and a little red.
 
 ## Why I built this
 
-I wanted a countdown app for my own requirements: track events that have passed and those still to come, in a clean interface, **without ads**. Moment was built to meet that need. There are no advertising SDKs, subscriptions, accounts, or tracking services. It works offline and does not request internet access.
+I wanted a countdown app for my own requirements: track events that have passed and those still to come, in a clean interface, **without ads**. Time Until was built to meet that need. There are no advertising SDKs, subscriptions, accounts, or tracking services. It works offline and does not request internet access.
 
 ## Screenshots
 
 | Your timeline | Less than a day away |
 | --- | --- |
-| <img src="docs/screenshots/home-dark.png" width="280" alt="Moment timeline in dark mode"> | <img src="docs/screenshots/timer.png" width="280" alt="Large live timer for an event under 24 hours away"> |
+| <img src="docs/screenshots/home-dark.png" width="280" alt="Timeline in dark mode (previous branding)"> | <img src="docs/screenshots/timer.png" width="280" alt="Large live timer for an event under 24 hours away"> |
 
 ## Features
 
@@ -26,8 +26,8 @@ I wanted a countdown app for my own requirements: track events that have passed 
 
 ## Install
 
-1. Open [Releases](https://github.com/InukaWijerathna/moment/releases/latest).
-2. Download `Moment-v1.0.1.apk` to your Android phone.
+1. Open [Releases](https://github.com/InukaWijerathna/Moment-App/releases/latest).
+2. Download the latest signed APK to your Android phone. The v1.0.1 release is still named `Moment-v1.0.1.apk` and uses the previous branding. A signed Time Until release will be published separately.
 3. Open the APK and allow installation from that source if Android asks.
 
 Requires **Android 8.0 (API 26) or later**. This is a directly distributed APK, not a Play Store listing.
@@ -42,7 +42,7 @@ The first launch includes three sample events; edit or delete them to make the t
 
 Events and the theme preference are stored locally with Android SharedPreferences. No analytics or ad SDKs are included, and the manifest declares no network permission. Android's system backup may include app data when enabled on your device. Clearing app data removes locally stored events.
 
-This release does not include notifications, home-screen widgets, recurring events, or cloud sync. Moment is an independent project and is not affiliated with Nothing.
+This release does not include notifications, home-screen widgets, recurring events, or cloud sync. Time Until is an independent project and is not affiliated with Nothing.
 
 ## Build
 
