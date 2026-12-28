@@ -27,6 +27,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
@@ -108,7 +110,7 @@ private fun MomentApp() {
                 item {
                     Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween, verticalAlignment = Alignment.CenterVertically) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            Box(Modifier.size(8.dp).background(Red, CircleShape)); Spacer(Modifier.width(8.dp)); Label("MOMENT / TIME, KEPT.")
+                            Box(Modifier.size(8.dp).background(Red, CircleShape)); Spacer(Modifier.width(8.dp)); Label("TIME UNTIL / TIME, KEPT.")
                         }
                         TextButton(onClick = { dark = !dark; prefs.edit().putBoolean("dark", dark).apply() }) { Text(if (dark) "LIGHT ◐" else "DARK ◑", fontFamily = Mono, fontSize = 11.sp, color = colors.onBackground) }
                     }
@@ -168,9 +170,9 @@ private fun Label(text: String, modifier: Modifier = Modifier) {
 @Composable
 private fun DotTitle() {
     val color = MaterialTheme.colorScheme.onBackground
-    val glyphs = listOf("10001/11011/10101/10101/10001/10001/10001", "01110/10001/10001/10001/10001/10001/01110", "10001/11011/10101/10101/10001/10001/10001", "11111/10000/10000/11110/10000/10000/11111", "10001/11001/10101/10011/10001/10001/10001", "11111/00100/00100/00100/00100/00100/00100")
-    Canvas(Modifier.fillMaxWidth().height(62.dp)) {
-        val step = minOf(size.width / 36f, size.height / 7f)
+    val glyphs = listOf("11111/00100/00100/00100/00100/00100/00100", "11111/00100/00100/00100/00100/00100/11111", "10001/11011/10101/10101/10001/10001/10001", "11111/10000/10000/11110/10000/10000/11111", "00000/00000/00000/00000/00000/00000/00000", "10001/10001/10001/10001/10001/10001/01110", "10001/11001/10101/10011/10001/10001/10001", "11111/00100/00100/00100/00100/00100/00100", "11111/00100/00100/00100/00100/00100/11111", "10000/10000/10000/10000/10000/10000/11111")
+    Canvas(Modifier.fillMaxWidth().height(46.dp).semantics { contentDescription = "Time Until" }) {
+        val step = minOf(size.width / (glyphs.size * 6f), size.height / 7f)
         glyphs.forEachIndexed { letter, glyph -> glyph.split('/').forEachIndexed { y, row -> row.forEachIndexed { x, bit ->
             if (bit == '1') drawCircle(color, step * .31f, Offset((letter * 6 + x + .5f) * step, (y + .5f) * step))
         } } }
