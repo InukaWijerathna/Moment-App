@@ -1,8 +1,10 @@
 # Time Until — Countdown & Count-up App
 
+Part of **Android Suite** — a collection of independent, focused Android applications.
+
 **An ad-free Android app for the moments ahead and the memories behind.**
 
-Time Until (formerly Moment) tracks upcoming events and time elapsed since past events, with a Nothing OS-inspired interface: monochrome cards, dot-matrix lettering, and a little red.
+Time Until (formerly Moment) tracks upcoming events and time elapsed since past events, with monochrome cards, dot-matrix lettering, and a red accent.
 
 ## Why I built this
 
@@ -20,14 +22,14 @@ I wanted a countdown app for my own requirements: track events that have passed 
 - Automatic emphasis: large day count at 24 hours or more; large `HH:MM:SS` timer and small day count below 24 hours.
 - Add, edit, and delete events with native date and time pickers.
 - All, Upcoming, and Past filters, plus Life, Travel, and Work categories.
-- Light and dark themes, a timer launcher icon, and themed Android icon support.
+- Light and dark themes, an adaptive hourglass launcher icon, and themed Android icon support.
 - Local storage that survives app restarts.
 - No ads, account signup, or internet requirement.
 
 ## Install
 
-1. Open [Releases](https://github.com/InukaWijerathna/Moment-App/releases/latest).
-2. Download the latest signed APK to your Android phone. The v1.0.1 release is still named `Moment-v1.0.1.apk` and uses the previous branding. A signed Time Until release will be published separately.
+1. Open [Releases](https://github.com/InukaWijerathna/android_Time-Until/releases/latest).
+2. Download the latest signed APK to your Android phone. The v1.0.1 release is still named `Moment-v1.0.1.apk` and uses the previous branding. The source is prepared for v1.0.2; a signed APK with the new branding is not yet published.
 3. Open the APK and allow installation from that source if Android asks.
 
 Requires **Android 8.0 (API 26) or later**. This is a directly distributed APK, not a Play Store listing.
@@ -42,7 +44,7 @@ The first launch includes three sample events; edit or delete them to make the t
 
 Events and the theme preference are stored locally with Android SharedPreferences. No analytics or ad SDKs are included, and the manifest declares no network permission. Android's system backup may include app data when enabled on your device. Clearing app data removes locally stored events.
 
-This release does not include notifications, home-screen widgets, recurring events, or cloud sync. Time Until is an independent project and is not affiliated with Nothing.
+This release does not include notifications, home-screen widgets, recurring events, or cloud sync. Time Until is independently developed.
 
 ## Build
 
