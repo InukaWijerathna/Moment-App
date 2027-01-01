@@ -8,12 +8,6 @@ Time Until (formerly Moment) tracks upcoming events and time elapsed since past 
 
 I wanted a countdown app for my own requirements: track events that have passed and those still to come, in a clean interface, **without ads**. Time Until was built to meet that need. There are no advertising SDKs, subscriptions, accounts, or tracking services. It works offline and does not request internet access.
 
-## Screenshots
-
-| Your timeline | Less than a day away |
-| --- | --- |
-| <img src="docs/screenshots/home-dark.png" width="280" alt="Timeline in dark mode (previous branding)"> | <img src="docs/screenshots/timer.png" width="280" alt="Large live timer for an event under 24 hours away"> |
-
 ## Features
 
 - Live countdowns for upcoming events and elapsed time for past events.
