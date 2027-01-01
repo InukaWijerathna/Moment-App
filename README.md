@@ -1,7 +1,5 @@
 # Time Until — Countdown & Count-up App
 
-Part of **Android Suite** — a collection of independent, focused Android applications.
-
 **An ad-free Android app for the moments ahead and the memories behind.**
 
 Time Until (formerly Moment) tracks upcoming events and time elapsed since past events, with monochrome cards, dot-matrix lettering, and a red accent.
@@ -28,8 +26,8 @@ I wanted a countdown app for my own requirements: track events that have passed 
 
 ## Install
 
-1. Open [Releases](https://github.com/InukaWijerathna/android_Time-Until/releases/latest).
-2. Download the latest signed APK to your Android phone. The v1.0.1 release is still named `Moment-v1.0.1.apk` and uses the previous branding. The source is prepared for v1.0.2; a signed APK with the new branding is not yet published.
+1. Open [Releases](https://github.com/InukaWijerathna/Time-Until-App/releases/latest).
+2. Download the latest release APK to your Android phone. The v1.0.2 release lists `TimeUntil-v1.0.2.apk` and `SHA256SUMS.txt`.
 3. Open the APK and allow installation from that source if Android asks.
 
 Requires **Android 8.0 (API 26) or later**. This is a directly distributed APK, not a Play Store listing.
