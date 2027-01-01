@@ -82,3 +82,9 @@ Then run `gradlew.bat assembleRelease` on Windows or `./gradlew assembleRelease`
 ## Validation
 
 The app has been built and exercised on an Android emulator. Checks covered live countdowns, event creation and editing, delete confirmation and cancellation, persistence after restart, upcoming/past filters, both themes, and the automatic transition below 24 hours for the timer layout. Physical-device testing is still welcome.
+
+## Copyright and source availability
+
+Copyright © 2027 Inuka Wijerathna. All rights reserved to the original work.
+
+Source code is provided for reference. No open-source license is granted. Third-party components remain subject to their respective licenses.
